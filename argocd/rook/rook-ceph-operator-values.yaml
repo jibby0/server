@@ -160,7 +160,7 @@ csi:
     - key: storage-node
       operator: Equal
       value: "true"
-      effect: PreferNoSchedule
+      effect: NoSchedule
 
   # -- The node labels for affinity of the CSI provisioner deployment [^1]
   provisionerNodeAffinity: "storage-node=true" #key1=value1,value2; key2=value3
@@ -172,7 +172,7 @@ csi:
     - key: storage-node
       operator: Equal
       value: "true"
-      effect: PreferNoSchedule
+      effect: NoSchedule
 
   # -- Enable Ceph CSI Liveness sidecar deployment
   enableLiveness: true

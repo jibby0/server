@@ -64,7 +64,7 @@ cephClusterSpec:
         - key: storage-node
           operator: Equal
           value: "true"
-          effect: PreferNoSchedule
+          effect: NoSchedule
 
   resources:
     mgr:
