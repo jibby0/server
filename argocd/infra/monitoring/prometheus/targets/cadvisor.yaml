@@ -1,0 +1,18 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  labels:
+    app: cadvisor
+    name: cadvisor
+  name: cadvisor
+  namespace: monitoring
+spec:
+  podMetricsEndpoints:
+  - port: http
+  namespaceSelector:
+    matchNames:
+    - cadvisor
+  selector:
+    matchLabels:
+      app: cadvisor
+
