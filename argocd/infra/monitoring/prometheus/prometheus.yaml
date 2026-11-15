@@ -54,4 +54,4 @@ spec:
         storageClassName: ceph-block-ssd
         resources:
           requests:
-            storage: 50Gi
+            storage: 75Gi
