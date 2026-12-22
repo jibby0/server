@@ -1,0 +1,15 @@
+apiVersion: ceph.rook.io/v1
+kind: CephObjectStoreUser
+metadata:
+  name: iris
+  namespace: rook-ceph
+spec:
+  store: ceph-objectstore-ec
+  displayName: iris
+  quotas:
+    maxBuckets: 2
+    maxSize: 28T
+    maxObjects: -1
+  capabilities:
+    user: "*"
+    bucket: "*"
